@@ -1,0 +1,75 @@
+/* Базові налаштування для перегляду */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+/* Чорна зовнішня рамка */
+.main-container {
+    border: 3px solid black;
+    padding: 15px;
+    width: 90%;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: white;
+}
+
+/* Зелені секції (верхня та нижня) */
+.section {
+    border: 3px solid #4CAF50;
+    padding: 15px;
+    display: flex;
+    gap: 15px;
+}
+
+/* Верхня частина з рожевими блоками */
+.top-section {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+
+.pink-box {
+    width: 120px;
+    height: 120px;
+    border: 3px solid #FFC0CB;
+}
+
+/* Нижня частина з двома синіми колонками */
+.bottom-section {
+    display: flex;
+}
+
+.blue-column {
+    border: 3px solid #3F51B5;
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Помаранчеві контейнери */
+.orange-container {
+    border: 3px solid #FF9800;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    min-height: 80px;
+}
+
+.full-height {
+    flex-grow: 1;
+}
+
+/* Червоні бокси всередині помаранчевого */
+.red-box {
+    border: 3px solid #F44336;
+    flex: 1;
+    height: 60px;
+}
